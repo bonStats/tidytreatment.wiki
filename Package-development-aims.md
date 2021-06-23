@@ -1,4 +1,4 @@
-## Package development aims
+Current aims include
 
 - Methods for `BART` models: `wbart`, `pbart`, `lbart`, `mbart`, `mbart2` (others to come).
     - ~~Implement `fitted_draws`~~:
