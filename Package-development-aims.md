@@ -1,0 +1,23 @@
+## Package development aims
+
+- Methods for `BART` models: `wbart`, `pbart`, `lbart`, `mbart`, `mbart2` (others to come).
+    - ~~Implement `fitted_draws`~~:
+    - ~~Implement `predicted_draws`~~
+    - ~~Implement `residual_draws`~~
+    - ~~`treatment_effects`~~: Conditional (Average) Treatment Effects
+    - ~~Common support testing~~
+    - Unit testing
+- Methods for `bcf` models (see branch `bcf-hold` on github).
+    - ~~Implement `fitted_draws`~~ 
+    - Implement `predicted_draws`
+    - Implement `residual_draws`
+    - ~~`treatment_effects`~~
+    - Common support testing
+    - Unit testing
+- Methods for `bartMachine` models.
+    - ~~Implement `fitted_draws`~~:
+    - ~~Implement `predicted_draws`~~
+    - ~~Implement `residual_draws`~~
+    - ~~`treatment_effects`~~: Conditional (Average) Treatment Effects
+    - ~~Common support testing~~
+    - Unit testing 
